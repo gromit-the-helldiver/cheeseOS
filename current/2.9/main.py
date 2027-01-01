@@ -179,20 +179,11 @@ def draw_program_menu():
         name = programs[i][0]
         y = 8 + (i * 8)
         if i == program_hover:
-            oled.line(0,y - 2,128,y - 2,1)
-            oled.line(0,y - 1,128, y - 1,1)
-            oled.line(0,y,128,y,1)
-            oled.line(0,y + 1,128, y + 1,1)
-            oled.line(0,y + 2,128, y + 2,1)
-            oled.line(0,y + 3,128, y + 3,1)
-            oled.line(0,y + 4,128, y + 4,1)
-            oled.line(0,y + 5,128, y + 5,1)
-            oled.line(0,y + 6,128, y + 6,1)
-            oled.line(0,y + 7,128, y + 7,1)
+            oled.fill_rect(0,y - 1,128,9,1)
             oled.text(name,0,y,0)
         
         else:
-            oled.text(name,0,y,1)
+            oled.text(name,0,y)
     
             
     oled.text("Page " + str(program_page),65,56)
