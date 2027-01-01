@@ -27,5 +27,5 @@ Button 2 Top - GND (Pin 3)
 Button 2 Bottom - GP2
 
 Credits:
-SSD1306 Library by Guitarman9119 aka. NerdCave on YouTube. Although there aren't any licenses on his Raspberry-Pi-Pico- Library, I won't assume I can redistribute his library, so here is a link to the GitHub page for download.
+SSD1306 Library by Guitarman9119 aka. NerdCave on YouTube. Although there aren't any licenses on his Raspberry-Pi-Pico- Repository, I won't assume I can redistribute his library, so here is a link to the GitHub page for download.
 https://github.com/Guitarman9119/Raspberry-Pi-Pico-/blob/main/SSD1306%20OLED%20Display/ssd1306.py
